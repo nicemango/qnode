@@ -1,0 +1,13 @@
+{
+  "name": "tauri-app",
+  "version": "0.1.0",
+  "description": "A Tauri App",
+  "scripts": {
+    "dev": "tauri dev",
+    "build": "tauri build"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@tauri-apps/cli": "^1.5.0"
+  }
+}
